@@ -1,0 +1,4 @@
+const ANTHROPIC_API_KEY = process.env.ANTHROPIC_API_KEY || "";
+const TELEGRAM_BOT_TOKEN = process.env.TELEGRAM_BOT_TOKEN || "";
+
+export { ANTHROPIC_API_KEY, TELEGRAM_BOT_TOKEN };
